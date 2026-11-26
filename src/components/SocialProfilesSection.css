@@ -1,0 +1,116 @@
+.social-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.social-profile-card {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.social-profile-card--linkedin:hover {
+  border-color: rgba(79, 140, 255, 0.5);
+  box-shadow: 0 24px 60px -22px rgba(79, 140, 255, 0.25),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.social-profile-card--github:hover {
+  border-color: rgba(139, 92, 246, 0.5);
+  box-shadow: 0 24px 60px -22px rgba(139, 92, 246, 0.25),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.social-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.social-brand-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-gradient-subtle);
+  border: 1px solid rgba(111, 144, 255, 0.3);
+  color: var(--text-primary);
+  transition: transform 0.25s ease;
+}
+
+.social-profile-card:hover .social-brand-badge {
+  transform: scale(1.06);
+}
+
+.social-open-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  transition: border-color 0.22s ease, color 0.22s ease;
+}
+
+.social-profile-card:hover .social-open-pill {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.social-arrow {
+  transition: transform 0.22s ease;
+}
+
+.social-profile-card:hover .social-arrow {
+  transform: translate(2px, -2px);
+}
+
+.social-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.social-platform {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.social-handle {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--accent-blue);
+  margin-bottom: 4px;
+}
+
+.social-desc {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 760px) {
+  .social-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .social-profile-card {
+    padding: 24px;
+  }
+}

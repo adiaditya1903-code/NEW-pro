@@ -1,0 +1,40 @@
+.cert-vault-card {
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 680px;
+}
+
+.cert-vault-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-gradient-subtle);
+  border: 1px solid rgba(111, 144, 255, 0.3);
+  color: var(--accent-blue);
+}
+
+.cert-vault-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cert-vault-text {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 560px) {
+  .cert-vault-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+  }
+}

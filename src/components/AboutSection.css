@@ -1,0 +1,133 @@
+.about-bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-card {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about-card--intro {
+  grid-column: span 7;
+}
+
+.about-card--education {
+  grid-column: span 5;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 29, 46, 0.82) 0%,
+    rgba(13, 16, 26, 0.88) 100%
+  );
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease;
+}
+
+.about-card--education:hover {
+  border-color: var(--border-accent);
+  box-shadow: 0 26px 64px -22px rgba(79, 140, 255, 0.24),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.about-card-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.about-icon-wrap {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-gradient-subtle);
+  border: 1px solid rgba(99, 132, 255, 0.28);
+  color: var(--accent-blue);
+  transition: transform 0.26s ease, border-color 0.26s ease;
+}
+
+.about-card--education:hover .about-icon-wrap--edu {
+  transform: scale(1.06);
+  border-color: rgba(139, 92, 246, 0.52);
+}
+
+.about-card-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.about-card-body {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.about-interests {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.about-interest-chip {
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  transition: border-color 0.22s ease, color 0.22s ease, background-color 0.22s ease;
+}
+
+.about-interest-chip:hover {
+  border-color: rgba(111, 144, 255, 0.4);
+  color: var(--text-primary);
+  background: rgba(79, 140, 255, 0.08);
+}
+
+.about-actions {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.edu-content {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edu-degree {
+  font-family: var(--font-display);
+  font-size: 1.46rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.edu-college {
+  font-size: 1.04rem;
+  font-weight: 500;
+  color: var(--accent-cyan);
+}
+
+@media (max-width: 880px) {
+  .about-card--intro,
+  .about-card--education {
+    grid-column: span 12;
+  }
+}
